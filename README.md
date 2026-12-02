@@ -49,7 +49,7 @@ The project produces a fire-like rainbow particle effect that follows the mouse 
 
 3. Open the solution file in Visual Studio:
 
-   `VGP230_Week1a.slnx`
+   `ParticleSystem.slnx`
 
 4. Build and run the project.
 
@@ -64,11 +64,23 @@ The project produces a fire-like rainbow particle effect that follows the mouse 
 ## Project Structure
 
 ```text
-MyFirstParticleSystem/
-├── VGP230_Week1a/
-│   └── Project source files
-├── VGP230_Week1a.slnx
+ParticleSystem/
+│
+├── System/
+│   ├── main.cpp
+│   ├── Particle.cpp
+│   ├── Particle.h
+│   ├── ParticleSystem.cpp
+│   ├── ParticleSystem.h
+│   ├── System.vcxproj
+│   └── packages.config
+│
+├── .vshistory/
+│   └── ParticleSystem.slnx
+│
+├── .gitattributes
 ├── .gitignore
+├── ParticleSystem.slnx
 └── README.md
 ```
 
