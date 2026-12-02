@@ -38,13 +38,13 @@ The project produces a fire-like rainbow particle effect that follows the mouse 
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Gudeyori/MyFirstParticleSystem.git
+   git clone https://github.com/Gudeyori/ParticleSystem.git
    ```
 
 2. Navigate to the project directory:
 
    ```bash
-   cd MyFirstParticleSystem
+   cd ParticleSystem
    ```
 
 3. Open the solution file in Visual Studio:
